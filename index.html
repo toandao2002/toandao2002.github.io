@@ -108,7 +108,7 @@
     footer { padding:38px 0; color:#aeb7c8; background:#0d1421; }
     .footer-inner { display:flex; align-items:center; justify-content:space-between; gap:20px; }
     footer .brand { color:white; }
-    .footer-links { display:flex; gap:20px; font-size:13px; }
+    .footer-links { display:flex; flex-wrap:wrap; gap:14px 20px; font-size:13px; }
     .footer-links a { text-decoration:none; }
     @media (max-width:900px) { .hero-grid { grid-template-columns:1fr; gap:30px; } .hero-art { min-height:390px; width:min(540px,100%); margin:auto; } .featured-grid,.product-grid { grid-template-columns:repeat(2,1fr); } .about-grid { grid-template-columns:1fr; gap:36px; } }
     @media (max-width:640px) { .container { width:min(100% - 28px,1160px); } .nav { height:64px; } .menu-button { display:block; } .nav-links { display:none; position:absolute; top:64px; left:0; right:0; padding:20px; flex-direction:column; align-items:stretch; background:white; border-bottom:1px solid var(--line); } .nav-links.open { display:flex; } .hero { min-height:auto; } .hero-grid { padding:55px 0 40px; } h1 { font-size:40px; } .hero-copy>p { font-size:16px; } .hero-art { min-height:300px; } section { padding:68px 0; } .section-head { align-items:start; flex-direction:column; } .featured-grid,.product-grid { grid-template-columns:1fr; } .game-visual { aspect-ratio:16/10; } .video-wrap { aspect-ratio:16/10; } .about-copy { grid-template-columns:1fr; } .footer-inner { align-items:flex-start; flex-direction:column; } }
@@ -142,7 +142,7 @@
     </section>
     <section id="about"><div class="container about-grid"><div><p class="eyebrow">Về Toan Studio</p><h2>Chúng tôi tạo niềm vui từ những ý tưởng giản dị.</h2></div><div class="about-copy"><div><h3>Bắt mắt</h3><p>Màu sắc sống động, chuyển động vui tươi và trải nghiệm dễ chịu trên từng màn hình.</p></div><div><h3>Cuốn hút</h3><p>Lối chơi dễ hiểu, thử thách thú vị, phù hợp để thư giãn bất cứ lúc nào.</p></div></div></div></section>
   </main>
-  <footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">T</span><span>TOAN STUDIO</span></a><div class="footer-links"><a href="https://apps.apple.com/us/developer/ao-toan/id1871670312" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/dev?id=4886712816224357296" target="_blank" rel="noopener">Google Play</a></div><small>© <span id="year"></span> Toan Studio</small></div></footer>
+  <footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">T</span><span>TOAN STUDIO</span></a><div class="footer-links"><a href="https://apps.apple.com/us/developer/ao-toan/id1871670312" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/dev?id=4886712816224357296" target="_blank" rel="noopener">Google Play</a><a href="https://mail.google.com/mail/?view=cm&fs=1&to=toandaocut2002@gmail.com&su=Feedback%20Toan%20Studio" target="_blank" rel="noopener">Contact for support or feedback: toandaocut2002@gmail.com</a></div><small>© <span id="year"></span> Toan Studio</small></div></footer>
   <script>
     const IOS_DEV='https://apps.apple.com/us/developer/ao-toan/id1871670312';
     const PLAY_DEV='https://play.google.com/store/apps/dev?id=4886712816224357296';
