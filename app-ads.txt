@@ -32,6 +32,7 @@ admixer.net, 5c5e6567-8486-42b9-9315-9262bd744b71, RESELLER
 advertising.com, 28246, RESELLER
 advlion.com, 3117, RESELLER
 adwmg.com, 101303, RESELLER, c9688a22012618e7
+adwmg.com, 159512, RESELLER, c9688a22012618e7
 adyoulike.com, 76375ac0f5abb5a550c87326b9063b59, RESELLER
 adyoulike.com, 78afbc34fac571736717317117dfa247, RESELLER
 adyoulike.com, a2226c27fc2a6773f6a2b365e013513a, RESELLER
@@ -68,6 +69,7 @@ appnexus.com, 15980, RESELLER, f5ab79cb980f11d1
 appnexus.com, 17234, RESELLER
 appnexus.com, 17417, RESELLER, f5ab79cb980f11d1
 appnexus.com, 17779, RESELLER
+appnexus.com, 17973, RESELLER, f5ab79cb980f11d1
 appnexus.com, 4052, RESELLER
 appnexus.com, 6849, RESELLER
 appnexus.com, 7597, RESELLER, f5ab79cb980f11d1
@@ -114,6 +116,7 @@ bluexad.ai, 1945022290496327680, RESELLER
 bluexad.ai, 1946100279346728960, RESELLER
 bluexad.ai, 1947919201712738304, RESELLER
 bluexad.ai, 1996418805747683328, RESELLER
+bold-win.com, 1013, RESELLER, 71746737d0bab951
 bold-win.com, 1131, RESELLER, 71746737d0bab951
 bold-win.com, 1139, RESELLER, 71746737d0bab951
 bold-win.com, 1189, RESELLER, 71746737d0bab951
@@ -279,6 +282,8 @@ mman.kr, 32102, RESELLER
 mobismarter.com, 3294, RESELLER
 mobupps.com, c74d97b01eae257e44aa9d5bade97baf7726, RESELLER
 monetrix.ai, 10697, RESELLER
+monetrix.ai, 10761, RESELLER
+my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
 myfeature.tv, N1fNlXquFCVDX3gt6MJN, RESELLER
 nativo.com, 5958, RESELLER, 59521ca7cc5e9fee
 nativo.com, 6089, RESELLER, 59521ca7cc5e9fee
@@ -324,6 +329,7 @@ outbrain.com, 00092743fa380569f00f929c5c50dfccf8, RESELLER
 outbrain.com, 0073fa86cff719c752763d2c3ee52c8f00, RESELLER
 peak226.com, 12904, RESELLER
 playdigo.com, 1956, RESELLER
+playdigo.com, 1965, RESELLER
 playdigo.com, 1986, RESELLER, 92011346d63d3c30
 playdigo.com, 2010, RESELLER
 playdigo.com, 2041, RESELLER, 92011346d63d3c30
@@ -531,6 +537,7 @@ smaato.com, 1100058938, RESELLER, 07bcf65f187117b4
 smaato.com, 1100058954, RESELLER, 07bcf65f187117b4
 smaato.com, 1100059052, RESELLER, 07bcf65f187117b4
 smaato.com, 1100059282, RESELLER, 07bcf65f187117b4
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
 smaato.com, 1100059375, RESELLER, 07bcf65f187117b4
 smaato.com, 1100059476, RESELLER, 07bcf65f187117b4
 smaato.com, 1100059563, RESELLER, 07bcf65f187117b4
@@ -582,6 +589,7 @@ ssp.e-volution.ai, AJxF6R378a9M6CaTvK, RESELLER
 ssp.zetaglobal.net, 815, RESELLER
 start.io, 116712987, RESELLER
 start.io, 126412094, RESELLER
+start.io, 131192070, RESELLER
 start.io, 162328800, RESELLER
 start.io, 168507669, RESELLER
 start.io, 184783812, RESELLER
@@ -645,12 +653,14 @@ triplelift.com, 14740, RESELLER, 6c33edb13117fd86
 triplelift.com, 14798, RESELLER, 6c33edb13117fd86
 triplelift.com, 14826, RESELLER, 6c33edb13117fd86
 triplelift.com, 6998, RESELLER, 6c33edb13117fd86
+triplelift.com, 8614, RESELLER, 6c33edb13117fd86
 triplelift.com, 95054, RESELLER, 6c33edb13117fd86
 trustedstack.com, TSCLS3659, RESELLER
 trustedstack.com, TSTKQ5827, RESELLER
 ucfunnel.com, par-9A23ADEEDB99A76804B276748E8E2434, RESELLER
 ucfunnel.com, par-D2346AAB7ABD36B4CDD7BBD264BA92E2, RESELLER
 undertone.com, 4108, RESELLER
+undertone.com, 4325, RESELLER
 unrulymedia.com, 689559416, RESELLER
 ushareit.com, lc7dc692567a127a57, RESELLER
 ushareit.com, lcb555b3bc8667a09a, RESELLER
