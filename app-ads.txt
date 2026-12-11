@@ -666,7 +666,7 @@ ushareit.com, lc7dc692567a127a57, RESELLER
 ushareit.com, lcb555b3bc8667a09a, RESELLER
 ushareit.com, LCc6b8b1c8aca38e6f, RESELLER
 verve.com, 1007007, RESELLER, 0c8f5958fc2d6270
-verve.com, 1007302, RESELLER, 0c8f5958fc2d6282
+verve.com, 1007302, RESELLER, 0c8f5958fc2d6270
 verve.com, 1008379, RESELLER, 0c8f5958fc2d6270
 verve.com, 15503, RESELLER, 0c8f5958fc2d6270
 verve.com, 5897, RESELLER, 0c8f5958fc2d6270
