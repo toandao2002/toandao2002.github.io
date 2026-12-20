@@ -5,8 +5,7 @@ unity.com, 4743249, DIRECT, 96cabb5fbdde37a7
 ironsrc.com, 607171, DIRECT
 liftoff.ai, 69df84d3af129483b2f50700, DIRECT, c107d686becd2d77
 vungle.com, 69df84d3af129483b2f50700, DIRECT, c107d686becd2d77
-inmobi.com, edc70051fab94c9b8afef39a75759ffc, DIRECT, 83e75a7ae333ca9d
-tappx.com, b7d9f539c, DIRECT, 9f375a07da0318ec
+inmobi.com, edc70051fab94c9b8afef39a75759ffc, DIRECT, 83e75a7ae333ca9d 
 33across.com, 001Pg0000197KcKIAU, RESELLER, bbea06d9c4d2853c
 33across.com, 001pg00001dtxmwian, RESELLER
 acexchange.co.kr, 1317287336, RESELLER
